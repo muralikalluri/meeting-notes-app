@@ -1,0 +1,4 @@
+<div class="input-container">
+    <textarea [(ngModel)]="text" rows="10" [disabled]="disabled"></textarea>
+    <button (click)="onExtract()" [disabled]="disabled || !text.trim()">Extract Action Items</button>
+</div>

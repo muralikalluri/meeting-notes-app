@@ -1,0 +1,9 @@
+<div class="dashboard-container">
+    <h1>Meeting Action Item Extractor</h1>
+    <app-transcript-input (extract)="onExtract($event)" [disabled]="isLoading"></app-transcript-input>
+
+    <div *ngIf="isLoading" class="loading">Processing...</div>
+    <div *ngIf="errorMessage" style="color: red; margin: 1rem 0;">{{ errorMessage }}</div>
+
+    <app-action-items [items]="items"></app-action-items>
+</div>

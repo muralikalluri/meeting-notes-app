@@ -1,0 +1,14 @@
+# Maven
+backend/target/
+backend/*.log
+
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+
+# IDE
+.idea/
+.vscode/
+*.iml

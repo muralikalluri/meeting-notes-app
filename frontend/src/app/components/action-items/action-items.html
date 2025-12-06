@@ -1,0 +1,21 @@
+<div class="results-container" *ngIf="items.length > 0">
+    <h2>Action Items</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Owner</th>
+                    <th>Deadline</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of items">
+                    <td>{{ item.description }}</td>
+                    <td><span class="badge owner">{{ item.owner }}</span></td>
+                    <td><span class="badge deadline">{{ item.deadline }}</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
